@@ -1,3 +1,5 @@
+新入社員研修-Java基礎の演習問題用リポジトリ
+
 <details>
 <summary>Java応用演習問題集</summary>
 <div>
